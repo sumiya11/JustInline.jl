@@ -1,0 +1,17 @@
+name = "JustInline"
+uuid = "f2369526-9d24-4119-8d30-a2df1481aeeb"
+authors = ["Ricardo Buring <buring@lix.polytechnique.fr> and contributors"]
+version = "0.1.2-DEV"
+
+[deps]
+JIL_jll = "c52da81f-be52-5037-84d3-8e736894460a"
+
+[compat]
+JIL_jll = "0.1.1"
+julia = "1.6.0"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

@@ -1,0 +1,16 @@
+.test_template: &test_definition
+  tags:
+    - ifma
+  script:
+    - julia --color=yes -e 'using Pkg;
+      Pkg.develop(PackageSpec(path=pwd()));
+      Pkg.instantiate();
+      Pkg.test("JustInline"; coverage = false)'
+
+test:julia-latest:
+  image: julia:latest
+  <<: *test_definition
+
+test:julia-1.6:
+  image: julia:1.6
+  <<: *test_definition
